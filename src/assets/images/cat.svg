@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 고양이 몸체 -->
+  <ellipse cx="100" cy="130" rx="45" ry="35" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+
+  <!-- 고양이 머리 -->
+  <circle cx="100" cy="80" r="40" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+
+  <!-- 고양이 귀 -->
+  <polygon points="75,50 85,25 95,50" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+  <polygon points="105,50 115,25 125,50" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+
+  <!-- 귀 안쪽 -->
+  <polygon points="78,45 85,32 92,45" fill="#ffb84d"/>
+  <polygon points="108,45 115,32 122,45" fill="#ffb84d"/>
+
+  <!-- 고양이 눈 -->
+  <ellipse cx="88" cy="75" rx="8" ry="12" fill="#000"/>
+  <ellipse cx="112" cy="75" rx="8" ry="12" fill="#000"/>
+
+  <!-- 눈 하이라이트 -->
+  <ellipse cx="90" cy="72" rx="3" ry="4" fill="#fff"/>
+  <ellipse cx="114" cy="72" rx="3" ry="4" fill="#fff"/>
+
+  <!-- 고양이 코 -->
+  <polygon points="100,85 95,90 105,90" fill="#ff6b9d"/>
+
+  <!-- 고양이 입 -->
+  <path d="M100,92 Q92,98 85,95" stroke="#000" stroke-width="2" fill="none"/>
+  <path d="M100,92 Q108,98 115,95" stroke="#000" stroke-width="2" fill="none"/>
+
+  <!-- 고양이 수염 -->
+  <line x1="60" y1="78" x2="80" y2="80" stroke="#000" stroke-width="1.5"/>
+  <line x1="60" y1="85" x2="80" y2="85" stroke="#000" stroke-width="1.5"/>
+  <line x1="60" y1="92" x2="80" y2="90" stroke="#000" stroke-width="1.5"/>
+
+  <line x1="120" y1="80" x2="140" y2="78" stroke="#000" stroke-width="1.5"/>
+  <line x1="120" y1="85" x2="140" y2="85" stroke="#000" stroke-width="1.5"/>
+  <line x1="120" y1="90" x2="140" y2="92" stroke="#000" stroke-width="1.5"/>
+
+  <!-- 고양이 앞다리 -->
+  <ellipse cx="75" cy="155" rx="12" ry="25" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+  <ellipse cx="125" cy="155" rx="12" ry="25" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+
+  <!-- 고양이 뒷다리 -->
+  <ellipse cx="85" cy="170" rx="10" ry="20" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+  <ellipse cx="115" cy="170" rx="10" ry="20" fill="#ff9500" stroke="#e85d00" stroke-width="2"/>
+
+  <!-- 고양이 꼬리 -->
+  <path d="M145,130 Q170,120 160,90 Q155,70 170,50" stroke="#e85d00" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M145,130 Q170,120 160,90 Q155,70 170,50" stroke="#ff9500" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- 고양이 발가락 -->
+  <ellipse cx="75" cy="175" rx="8" ry="6" fill="#ffb84d"/>
+  <ellipse cx="125" cy="175" rx="8" ry="6" fill="#ffb84d"/>
+  <ellipse cx="85" cy="185" rx="6" ry="4" fill="#ffb84d"/>
+  <ellipse cx="115" cy="185" rx="6" ry="4" fill="#ffb84d"/>
+
+  <!-- 배 무늬 -->
+  <ellipse cx="100" cy="140" rx="20" ry="15" fill="#ffb84d"/>
+</svg>
